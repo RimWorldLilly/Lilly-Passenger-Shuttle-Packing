@@ -5,7 +5,7 @@
 - PackageId: `lilly.passengershuttlepacking`
 - Harmony ID: `lilly.passengershuttlepacking`
 - 대상: RimWorld 1.7 / Odyssey
-- 현재 버전: 1.1.2
+- 현재 버전: 1.1.4
 
 작업 시작 전에 이 문서와 [RimWorldModBase README.MD](https://github.com/RimWorldLilly/RimWorldModBase/blob/master/README.MD)를 모두 읽는다. 공통 빌드·경로·버전·CHANGELOG 규칙은 베이스 README를 따른다.
 
