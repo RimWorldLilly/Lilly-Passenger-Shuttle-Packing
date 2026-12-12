@@ -16,6 +16,9 @@ namespace Lilly.PassengerShuttlePacking
         private const float ButtonGap = 6f;
         private const float SidePadding = 8f;
 
+        private static readonly FieldInfo TransportersField =
+            AccessTools.Field(typeof(Dialog_LoadTransporters), "transporters");
+
         private static readonly FieldInfo TransferablesField =
             AccessTools.Field(typeof(Dialog_LoadTransporters), "transferables");
 
@@ -65,12 +68,18 @@ namespace Lilly.PassengerShuttlePacking
 
         private static bool IsPassengerShuttleDialog(Dialog_LoadTransporters dialog)
         {
-            if (dialog == null || dialog.transporters == null || dialog.transporters.Count == 0)
+            if (dialog == null || TransportersField == null)
             {
                 return false;
             }
 
-            CompTransporter firstTransporter = dialog.transporters[0];
+            var transporters = TransportersField.GetValue(dialog) as List<CompTransporter>;
+            if (transporters == null || transporters.Count == 0)
+            {
+                return false;
+            }
+
+            CompTransporter firstTransporter = transporters[0];
             return firstTransporter?.parent != null &&
                    firstTransporter.parent.TryGetComp<CompShuttle>() != null;
         }

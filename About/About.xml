@@ -19,5 +19,5 @@
     <li>brrainz.harmony</li>
   </loadAfter>
   <description>여객 왕복선 적재창에 물품과 Pawn 범주를 각각 최대 수량으로 선택하는 버튼 두 개를 추가합니다.</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.1.2</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.1.3</modVersion>
 </ModMetaData>
