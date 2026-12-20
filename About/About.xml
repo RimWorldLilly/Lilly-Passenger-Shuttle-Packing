@@ -18,6 +18,11 @@
   <loadAfter>
     <li>brrainz.harmony</li>
   </loadAfter>
-  <description>여객 왕복선 적재창에 물품과 Pawn 범주를 각각 최대 수량으로 선택하는 버튼 두 개를 추가합니다.</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.1.4</modVersion>
+  <description>RimWorld 1.7 / Odyssey용 모드입니다. 여객 왕복선의 적재창에 최대 수량 선택 버튼 두 개를 추가합니다.
+
+- 모든 물품 최대치: Pawn 범주가 아닌 물품을 각 항목의 최대 전송 수량으로 설정합니다.
+- 사람·동물 최대치: 사람, 동물, 메카노이드 등 Pawn 범주 항목만 최대 전송 수량으로 설정합니다.
+
+두 버튼은 서로 다른 범주만 변경하며, 바닐라 초기화·적재·취소 동작을 대체하지 않습니다.</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.1.7</modVersion>
 </ModMetaData>

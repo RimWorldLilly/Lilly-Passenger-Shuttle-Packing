@@ -1,3 +1,7 @@
+v1.1.7
+- [문서] About.xml의 modVersion을 누적 커밋 수 규칙에 맞춰 1.1.7로 갱신
+- [문서] About.xml 설명 보강
+
 v1.1.4
 - [문서] AI 작업 가이드의 현재 버전을 About.xml과 일치시킴.
 
