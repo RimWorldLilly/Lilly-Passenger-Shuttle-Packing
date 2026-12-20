@@ -1,28 +1,41 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <name>Lilly Passenger Shuttle Packing</name>
   <packageId>lilly.passengershuttlepacking</packageId>
   <author>Lilly</author>
   <url>https://github.com/RimWorldLilly/Lilly-Passenger-Shuttle-Packing</url>
-  <supportedVersions>
-    <li>1.7</li>
-  </supportedVersions>
+  <supportedVersions><li>1.7</li></supportedVersions>
   <modDependencies>
-    <li>
-      <packageId>brrainz.harmony</packageId>
-      <displayName>Harmony</displayName>
-      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
-      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
-    </li>
+    <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl><downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl></li>
   </modDependencies>
-  <loadAfter>
-    <li>brrainz.harmony</li>
-  </loadAfter>
-  <description>RimWorld 1.7 / Odyssey용 모드입니다. 여객 왕복선의 적재창에 최대 수량 선택 버튼 두 개를 추가합니다.
+  <loadAfter><li>brrainz.harmony</li></loadAfter>
+  <description>RimWorld 1.7 / Odyssey에서 여객 왕복선의 적재창에 물품 종류별 최대 전송 수량 버튼 두 개를 추가하는 편의 모드입니다. 일반 수송 포드나 다른 종류의 운송 수단에는 적용하지 않고, CompShuttle이 있는 수송기가 사용하는 적재창만 대상으로 합니다.
 
-- 모든 물품 최대치: Pawn 범주가 아닌 물품을 각 항목의 최대 전송 수량으로 설정합니다.
-- 사람·동물 최대치: 사람, 동물, 메카노이드 등 Pawn 범주 항목만 최대 전송 수량으로 설정합니다.
+[주요 기능]
+• 모든 물품 최대치: Pawn 범주가 아닌 전송 항목만 각 항목의 최대 전송 가능 수량으로 설정합니다.
+• 사람·동물 최대치: ThingCategory.Pawn으로 분류되는 항목만 최대 전송 가능 수량으로 설정합니다. 사람, 동물, 메카노이드 등 Pawn 범주가 포함됩니다.
+• 버튼은 여객 왕복선 적재창에서 바닐라 초기화 버튼과 적재/취소 버튼 사이에 표시됩니다.
+• 버튼마다 지정된 분류만 변경하며 다른 분류의 선택 수량은 보존합니다.
+• 화면 폭이 좁아 바닐라 초기화·적재 버튼과 겹칠 수 있는 경우에는 추가 버튼을 표시하지 않습니다.
 
-두 버튼은 서로 다른 범주만 변경하며, 바닐라 초기화·적재·취소 동작을 대체하지 않습니다.</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.1.7</modVersion>
+[적용 범위 및 의존성]
+• 여객 왕복선의 Dialog_LoadTransporters 창인지 확인한 뒤 두 버튼을 표시합니다.
+• 바닐라 초기화, 적재, 취소 기능을 대체하거나 변경하지 않습니다.
+• Lilly Ancient Hatch Packing과 별개의 독립 모드입니다.
+• Harmony와 Odyssey 여객 왕복선 기능이 필요합니다.
+
+English
+Adds two maximum-selection buttons to the passenger shuttle loading dialog in RimWorld 1.7 / Odyssey.
+
+[Features]
+• All Items Max sets every non-Pawn transferable entry to its maximum transferable count.
+• People & Animals Max sets only ThingCategory.Pawn entries to their maximum count, including humans, animals, and mechanoids.
+• The buttons appear between the vanilla Reset and Accept/Cancel controls in the passenger shuttle's loading dialog.
+• Each button changes only its own category and leaves the other category's counts unchanged.
+• If the dialog is too narrow to fit the extra controls without overlapping vanilla buttons, the added buttons are hidden.
+
+The patch checks that the Dialog_LoadTransporters window belongs to a transporter with CompShuttle. It does not replace the vanilla reset, load, or cancel behavior. This is a standalone mod and works independently of Lilly Ancient Hatch Packing. Harmony and the Odyssey passenger shuttle feature are required.
+
+More details &amp; source code: https://github.com/RimWorldLilly/Lilly-Passenger-Shuttle-Packing#readme</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.1.8</modVersion>
 </ModMetaData>

@@ -1,3 +1,6 @@
+v1.1.8
+- [문서] About.xml 설명을 여객 왕복선 Dialog_LoadTransporters 판별, Pawn/비-Pawn 최대 선택, 좁은 창에서 버튼 숨김 조건에 맞춰 한국어/영어로 상세화
+
 v1.1.7
 - [문서] About.xml의 modVersion을 누적 커밋 수 규칙에 맞춰 1.1.7로 갱신
 - [문서] About.xml 설명 보강
